@@ -46,3 +46,32 @@ console.log(typeof myfunction)
 console.log(typeof heors)
 //The type of Myfunction is objectfunction 
 // the type of other Non primitive datatype is function
+
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// There are two types of memory 
+// Stack (Primitive)  , Heap (Non-primitive)
+// All primitive data stored in stack like String , number , boolean , Null, undefined , Symbol  - stack is based on call by value
+// All Non -primitive data stored in Heap  - Heap is based on call by reference 
+ 
+  let myYoutubename = "hiteshchoudharydotcom";
+  let anotherName = myYoutubename;
+      anotherName = "chaiaurcode";
+      console.log(myYoutubename);
+      console.log(anotherName);
+      // output == hiteshchoudharydotcom  chaiaurcode here call by value works 
+
+      let userOne = {
+              email: "Aayush@google.com",
+              upi: "user@ybl"
+          
+      }
+      
+      let userTwo = userOne;
+
+      userTwo.email = "Aayush@gmail.com";
+
+      console.log(userOne.email);
+            console.log(userTwo.email);
+
+// If we talk on heap the the original value changes because call by reference work
